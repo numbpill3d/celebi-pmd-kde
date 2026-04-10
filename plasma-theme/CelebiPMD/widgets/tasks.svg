@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <defs>
+    <rect id="hint-stretch-borders"   width="1" height="1" fill="none"/>
+    <rect id="hint-no-border-padding" width="1" height="1" fill="none"/>
+    <linearGradient id="activeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#F25096" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#CC3878" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="hoverGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#F07AAC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E05090" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- normal: transparent -->
+  <g id="normal">
+    <rect id="topleft"     x="0"   y="0"   width="4"   height="4"   fill="none"/>
+    <rect id="top"         x="4"   y="0"   width="192" height="4"   fill="none"/>
+    <rect id="topright"    x="196" y="0"   width="4"   height="4"   fill="none"/>
+    <rect id="left"        x="0"   y="4"   width="4"   height="192" fill="none"/>
+    <rect id="center"      x="4"   y="4"   width="192" height="192" fill="none"/>
+    <rect id="right"       x="196" y="4"   width="4"   height="192" fill="none"/>
+    <rect id="bottomleft"  x="0"   y="196" width="4"   height="4"   fill="none"/>
+    <rect id="bottom"      x="4"   y="196" width="192" height="4"   fill="none"/>
+    <rect id="bottomright" x="196" y="196" width="4"   height="4"   fill="none"/>
+  </g>
+
+  <!-- hover: warm pink wash -->
+  <g id="hover" transform="translate(0,50)">
+    <rect id="topleft"     x="0"   y="0"   width="4"   height="4"   fill="#F07AAC" fill-opacity="0.35"/>
+    <rect id="top"         x="4"   y="0"   width="192" height="4"   fill="#F07AAC" fill-opacity="0.35"/>
+    <rect id="topright"    x="196" y="0"   width="4"   height="4"   fill="#F07AAC" fill-opacity="0.35"/>
+    <rect id="left"        x="0"   y="4"   width="4"   height="192" fill="#F07AAC" fill-opacity="0.15"/>
+    <rect id="center"      x="4"   y="4"   width="192" height="192" fill="url(#hoverGrad)"/>
+    <rect id="right"       x="196" y="4"   width="4"   height="192" fill="#F07AAC" fill-opacity="0.15"/>
+    <rect id="bottomleft"  x="0"   y="196" width="4"   height="4"   fill="#F07AAC" fill-opacity="0.15"/>
+    <rect id="bottom"      x="4"   y="196" width="192" height="4"   fill="#F07AAC" fill-opacity="0.15"/>
+    <rect id="bottomright" x="196" y="196" width="4"   height="4"   fill="#F07AAC" fill-opacity="0.15"/>
+  </g>
+
+  <!-- focus / active: vivid pink border, clear fill -->
+  <g id="focus" transform="translate(0,100)">
+    <rect id="topleft"     x="0"   y="0"   width="4"   height="4"   fill="#F25096" fill-opacity="0.85"/>
+    <rect id="top"         x="4"   y="0"   width="192" height="4"   fill="#F25096" fill-opacity="0.85"/>
+    <rect id="topright"    x="196" y="0"   width="4"   height="4"   fill="#F25096" fill-opacity="0.85"/>
+    <rect id="left"        x="0"   y="4"   width="4"   height="192" fill="#F25096" fill-opacity="0.40"/>
+    <rect id="center"      x="4"   y="4"   width="192" height="192" fill="url(#activeGrad)"/>
+    <rect id="right"       x="196" y="4"   width="4"   height="192" fill="#F25096" fill-opacity="0.40"/>
+    <rect id="bottomleft"  x="0"   y="196" width="4"   height="4"   fill="#F25096" fill-opacity="0.40"/>
+    <rect id="bottom"      x="4"   y="196" width="192" height="4"   fill="#F25096" fill-opacity="0.40"/>
+    <rect id="bottomright" x="196" y="196" width="4"   height="4"   fill="#F25096" fill-opacity="0.40"/>
+  </g>
+
+  <!-- minimized: understated top line -->
+  <g id="minimized" transform="translate(0,150)">
+    <rect id="topleft"     x="0"   y="0"   width="4"   height="4"   fill="#F07AAC" fill-opacity="0.55"/>
+    <rect id="top"         x="4"   y="0"   width="192" height="4"   fill="#F07AAC" fill-opacity="0.55"/>
+    <rect id="topright"    x="196" y="0"   width="4"   height="4"   fill="#F07AAC" fill-opacity="0.55"/>
+    <rect id="left"        x="0"   y="4"   width="4"   height="192" fill="none"/>
+    <rect id="center"      x="4"   y="4"   width="192" height="192" fill="#F07AAC" fill-opacity="0.08"/>
+    <rect id="right"       x="196" y="4"   width="4"   height="192" fill="none"/>
+    <rect id="bottomleft"  x="0"   y="196" width="4"   height="4"   fill="none"/>
+    <rect id="bottom"      x="4"   y="196" width="192" height="4"   fill="none"/>
+    <rect id="bottomright" x="196" y="196" width="4"   height="4"   fill="none"/>
+  </g>
+</svg>

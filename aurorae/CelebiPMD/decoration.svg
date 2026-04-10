@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Aurorae: Celebi PMD Light Enhanced
+  Active:   warm pink gradient titlebar, vivid pink bottom border
+  Inactive: washed out, faint
+  Buttons:  more saturated, cleaner icons, drop shadow hint
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+  <defs>
+    <!-- active titlebar: warmer, more visible pink gradient -->
+    <linearGradient id="titleAct" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FFF0F7"/>
+      <stop offset="50%"  stop-color="#FFE2EF"/>
+      <stop offset="100%" stop-color="#FFD0E8"/>
+    </linearGradient>
+    <!-- inactive: barely there -->
+    <linearGradient id="titleIna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FFFAFC"/>
+      <stop offset="100%" stop-color="#FFF2F8"/>
+    </linearGradient>
+
+    <!-- close: vivid pink pill -->
+    <linearGradient id="closeN" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FF7AAE"/>
+      <stop offset="100%" stop-color="#F25096"/>
+    </linearGradient>
+    <linearGradient id="closeH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FF9AC4"/>
+      <stop offset="100%" stop-color="#F06DAA"/>
+    </linearGradient>
+
+    <!-- action buttons: soft rose pill -->
+    <linearGradient id="actN" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FFCCE0"/>
+      <stop offset="100%" stop-color="#FFB4D0"/>
+    </linearGradient>
+    <linearGradient id="actH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FF8CBB"/>
+      <stop offset="100%" stop-color="#F25096"/>
+    </linearGradient>
+
+    <!-- subtle inner top sheen -->
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FFFFFF" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ======================================================
+       ACTIVE FRAME
+       light pink gradient, vivid pink bottom border
+       ====================================================== -->
+  <g id="decoration">
+    <rect id="topleft"     x="0"  y="0"  width="3"  height="3"  fill="#FFF0F7"/>
+    <rect id="top"         x="3"  y="0"  width="94" height="3"  fill="#FFF0F7"/>
+    <rect id="topright"    x="97" y="0"  width="3"  height="3"  fill="#FFF0F7"/>
+    <rect id="left"        x="0"  y="3"  width="3"  height="94" fill="#FFD8EC"/>
+    <rect id="center"      x="3"  y="3"  width="94" height="94" fill="url(#titleAct)"/>
+    <!-- top sheen over center -->
+    <rect                  x="3"  y="3"  width="94" height="28" fill="url(#sheen)"/>
+    <rect id="right"       x="97" y="3"  width="3"  height="94" fill="#FFD8EC"/>
+    <!-- vivid pink bottom border -->
+    <rect id="bottomleft"  x="0"  y="97" width="3"  height="3"  fill="#F25096"/>
+    <rect id="bottom"      x="3"  y="97" width="94" height="3"  fill="#F25096"/>
+    <rect id="bottomright" x="97" y="97" width="3"  height="3"  fill="#F25096"/>
+  </g>
+
+  <!-- ======================================================
+       INACTIVE FRAME
+       ====================================================== -->
+  <g id="decoration-inactive" transform="translate(110,0)">
+    <rect id="topleft"     x="0"  y="0"  width="3"  height="3"  fill="#FFFAFC"/>
+    <rect id="top"         x="3"  y="0"  width="94" height="3"  fill="#FFFAFC"/>
+    <rect id="topright"    x="97" y="0"  width="3"  height="3"  fill="#FFFAFC"/>
+    <rect id="left"        x="0"  y="3"  width="3"  height="94" fill="#FFF2F8"/>
+    <rect id="center"      x="3"  y="3"  width="94" height="94" fill="url(#titleIna)"/>
+    <rect id="right"       x="97" y="3"  width="3"  height="94" fill="#FFF2F8"/>
+    <rect id="bottomleft"  x="0"  y="97" width="3"  height="3"  fill="#FFCCE0"/>
+    <rect id="bottom"      x="3"  y="97" width="94" height="3"  fill="#FFCCE0"/>
+    <rect id="bottomright" x="97" y="97" width="3"  height="3"  fill="#FFCCE0"/>
+  </g>
+
+  <!-- ======================================================
+       CLOSE — vivid pink pill with white X
+       ====================================================== -->
+  <g id="close" transform="translate(0,110)">
+    <rect width="22" height="22" rx="11" fill="url(#closeN)"/>
+    <!-- inner sheen -->
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.25"/>
+    <line x1="7" y1="7" x2="15" y2="15" stroke="#FFFFFF" stroke-width="2"   stroke-linecap="round"/>
+    <line x1="15" y1="7" x2="7" y2="15" stroke="#FFFFFF" stroke-width="2"   stroke-linecap="round"/>
+  </g>
+  <g id="close-hover" transform="translate(28,110)">
+    <rect width="22" height="22" rx="11" fill="url(#closeH)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.30"/>
+    <line x1="7" y1="7" x2="15" y2="15" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="15" y1="7" x2="7" y2="15" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g id="close-pressed" transform="translate(56,110)">
+    <rect width="22" height="22" rx="11" fill="#CC2060"/>
+    <line x1="7" y1="7" x2="15" y2="15" stroke="#FFFFFF" stroke-width="2"   stroke-linecap="round"/>
+    <line x1="15" y1="7" x2="7" y2="15" stroke="#FFFFFF" stroke-width="2"   stroke-linecap="round"/>
+  </g>
+
+  <!-- ======================================================
+       MAXIMIZE
+       ====================================================== -->
+  <g id="maximize" transform="translate(0,140)">
+    <rect width="22" height="22" rx="11" fill="url(#actN)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.30"/>
+    <rect x="6" y="6" width="10" height="10" rx="1.5" fill="none" stroke="#C03870" stroke-width="1.5"/>
+  </g>
+  <g id="maximize-hover" transform="translate(28,140)">
+    <rect width="22" height="22" rx="11" fill="url(#actH)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.25"/>
+    <rect x="6" y="6" width="10" height="10" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <g id="maximize-pressed" transform="translate(56,140)">
+    <rect width="22" height="22" rx="11" fill="#CC2060"/>
+    <rect x="6" y="6" width="10" height="10" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- ======================================================
+       RESTORE
+       ====================================================== -->
+  <g id="restore" transform="translate(0,170)">
+    <rect width="22" height="22" rx="11" fill="url(#actN)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.30"/>
+    <rect x="9" y="6" width="7" height="7" rx="1" fill="none"    stroke="#C03870" stroke-width="1.5"/>
+    <rect x="6" y="9" width="7" height="7" rx="1" fill="#FFCCE0" stroke="#C03870" stroke-width="1.5"/>
+  </g>
+  <g id="restore-hover" transform="translate(28,170)">
+    <rect width="22" height="22" rx="11" fill="url(#actH)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.25"/>
+    <rect x="9" y="6" width="7" height="7" rx="1" fill="none"    stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="6" y="9" width="7" height="7" rx="1" fill="#FF8CBB" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <g id="restore-pressed" transform="translate(56,170)">
+    <rect width="22" height="22" rx="11" fill="#CC2060"/>
+    <rect x="9" y="6" width="7" height="7" rx="1" fill="none"    stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="6" y="9" width="7" height="7" rx="1" fill="#CC2060" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- ======================================================
+       MINIMIZE
+       ====================================================== -->
+  <g id="minimize" transform="translate(0,200)">
+    <rect width="22" height="22" rx="11" fill="url(#actN)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.30"/>
+    <line x1="6" y1="15" x2="16" y2="15" stroke="#C03870" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="minimize-hover" transform="translate(28,200)">
+    <rect width="22" height="22" rx="11" fill="url(#actH)"/>
+    <rect width="22" height="11" rx="11" fill="#FFFFFF" fill-opacity="0.25"/>
+    <line x1="6" y1="15" x2="16" y2="15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="minimize-pressed" transform="translate(56,200)">
+    <rect width="22" height="22" rx="11" fill="#CC2060"/>
+    <line x1="6" y1="15" x2="16" y2="15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

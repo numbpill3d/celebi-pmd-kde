@@ -1,0 +1,32 @@
+; Aurorae Window Decoration Config: Celebi PMD — Y2K Ethereal
+; Pastel pink titlebar, pill buttons, rounded top
+
+[General]
+ActiveTextColor=210,0,90
+InactiveTextColor=195,140,165
+UseDecorationColors=false
+AnimationTime=150
+
+; Titlebar — tall enough for pill buttons with padding
+TitleHeight=32
+TitleEdgeTop=5
+TitleEdgeBottom=5
+TitleEdgeLeft=10
+TitleEdgeRight=10
+TitleBorderLeft=4
+TitleBorderRight=4
+
+; Window borders
+BorderLeft=3
+BorderRight=3
+BorderBottom=8
+
+; Buttons — pill shaped (square bounding box, rounding done in SVG)
+ButtonWidth=24
+ButtonHeight=24
+ButtonSpacingLeft=4
+ButtonSpacingRight=4
+ExplicitButtonSpacer=2
+PaddingBottom=4
+
+TitleAlignment=1

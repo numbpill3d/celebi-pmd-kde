@@ -1,0 +1,107 @@
+; Konsole Color Scheme: Celebi PMD — Y2K Ethereal
+; Deep space purple bg, pastel pink + lavender foreground
+
+[Background]
+Color=14,10,28
+
+[BackgroundFaint]
+Color=20,14,40
+
+[BackgroundIntense]
+Color=28,18,56
+
+[Color0]
+Color=14,10,28
+
+[Color0Faint]
+Color=32,22,56
+
+[Color0Intense]
+Color=50,36,84
+
+[Color1]
+; red → pastel rose (errors)
+Color=220,80,130
+
+[Color1Faint]
+Color=150,55,90
+
+[Color1Intense]
+Color=255,140,180
+
+[Color2]
+; green → soft mint (success)
+Color=100,220,170
+
+[Color2Faint]
+Color=65,155,120
+
+[Color2Intense]
+Color=140,255,210
+
+[Color3]
+; yellow → peach (warnings)
+Color=255,210,130
+
+[Color3Faint]
+Color=180,145,85
+
+[Color3Intense]
+Color=255,235,165
+
+[Color4]
+; blue → lavender (info)
+Color=150,130,255
+
+[Color4Faint]
+Color=100,88,185
+
+[Color4Intense]
+Color=200,185,255
+
+[Color5]
+; magenta → pastel pink (special/celebi)
+Color=255,145,195
+
+[Color5Faint]
+Color=185,98,148
+
+[Color5Intense]
+Color=255,195,225
+
+[Color6]
+; cyan → soft periwinkle
+Color=130,200,255
+
+[Color6Faint]
+Color=85,145,195
+
+[Color6Intense]
+Color=175,225,255
+
+[Color7]
+; white → warm petal white
+Color=220,205,230
+
+[Color7Faint]
+Color=155,140,168
+
+[Color7Intense]
+Color=255,245,255
+
+[Foreground]
+Color=255,240,248
+
+[ForegroundFaint]
+Color=185,155,195
+
+[ForegroundIntense]
+Color=255,250,255
+
+[General]
+Anchor=0
+Blur=false
+ColorRandomization=false
+Description=Celebi PMD
+Opacity=95
+Wallpaper=

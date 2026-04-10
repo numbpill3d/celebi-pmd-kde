@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Panel: warm pastel pink, more saturated gradient, 3px bottom accent
+  subtle top-to-bottom gradient gives it depth without being heavy
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100">
+  <defs>
+    <rect id="hint-stretch-borders"   width="1" height="1" fill="none"/>
+    <rect id="hint-no-border-padding" width="1" height="1" fill="none"/>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#FFF5FA" stop-opacity="0.97"/>
+      <stop offset="40%"  stop-color="#FFE8F2" stop-opacity="0.97"/>
+      <stop offset="100%" stop-color="#FFD8EC" stop-opacity="0.97"/>
+    </linearGradient>
+  </defs>
+
+  <!-- top: matches body -->
+  <rect id="topleft"     x="0"  y="0"  width="3"  height="3"  fill="#FFEEF7" fill-opacity="0.97"/>
+  <rect id="top"         x="3"  y="0"  width="94" height="3"  fill="#FFEEF7" fill-opacity="0.97"/>
+  <rect id="topright"    x="97" y="0"  width="3"  height="3"  fill="#FFEEF7" fill-opacity="0.97"/>
+
+  <!-- sides: match body -->
+  <rect id="left"        x="0"  y="3"  width="3"  height="94" fill="#FFE0F0" fill-opacity="0.97"/>
+  <rect id="right"       x="97" y="3"  width="3"  height="94" fill="#FFE0F0" fill-opacity="0.97"/>
+
+  <!-- bottom accent: vivid pink, 3px -->
+  <rect id="bottomleft"  x="0"  y="97" width="3"  height="3"  fill="#F25096"/>
+  <rect id="bottom"      x="3"  y="97" width="94" height="3"  fill="#F25096"/>
+  <rect id="bottomright" x="97" y="97" width="3"  height="3"  fill="#F25096"/>
+
+  <rect id="center"      x="3"  y="3"  width="94" height="94" fill="url(#panelGrad)"/>
+</svg>
